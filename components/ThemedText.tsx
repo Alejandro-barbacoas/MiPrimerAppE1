@@ -46,6 +46,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 32,
     fontWeight: 'bold',
+    color: 'purple',
     lineHeight: 32,
   },
   subtitle: {
